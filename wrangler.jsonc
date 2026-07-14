@@ -15,9 +15,6 @@
         "required": [
           "WEATHER_API_KEY",
           "WEATHER_API_LOCATION",
-          "WEATHER_API_CITY",
-          "WEATHER_API_REGION",
-          "WEATHER_API_COUNTRY"
         ]
       }
     }
@@ -26,9 +23,6 @@
     "required": [
       "WEATHER_API_KEY",
       "WEATHER_API_LOCATION",
-      "WEATHER_API_CITY",
-      "WEATHER_API_REGION",
-      "WEATHER_API_COUNTRY"
     ]
   }
   // "compatibility_flags": [
