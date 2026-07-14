@@ -1,0 +1,63 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "weather-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-14",
+  "vars": {
+    "CORS_ORIGIN": "*"
+  },
+  "env": {
+    "dev": {
+      "vars": {
+        "CORS_ORIGIN": "*"
+      },
+      "secrets": {
+        "required": [
+          "WEATHER_API_KEY",
+          "WEATHER_API_LOCATION",
+          "WEATHER_API_CITY",
+          "WEATHER_API_REGION",
+          "WEATHER_API_COUNTRY"
+        ]
+      }
+    }
+  },
+  "secrets": {
+    "required": [
+      "WEATHER_API_KEY",
+      "WEATHER_API_LOCATION",
+      "WEATHER_API_CITY",
+      "WEATHER_API_REGION",
+      "WEATHER_API_COUNTRY"
+    ]
+  }
+  // "compatibility_flags": [
+  //   "nodejs_compat"
+  // ],
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "MY_KV_NAMESPACE",
+  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  //   }
+  // ],
+  // "r2_buckets": [
+  //   {
+  //     "binding": "MY_BUCKET",
+  //     "bucket_name": "my-bucket"
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "MY_DB",
+  //     "database_name": "my-database",
+  //     "database_id": ""
+  //   }
+  // ],
+  // "ai": {
+  //   "binding": "AI"
+  // },
+  // "observability": {
+  //   "enabled": true,
+  //   "head_sampling_rate": 1
+  // }
+}

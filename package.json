@@ -1,0 +1,16 @@
+{
+  "name": "weatherProxy",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --env dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^5.20260714.1",
+    "hono": "^4.12.30"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  }
+}
